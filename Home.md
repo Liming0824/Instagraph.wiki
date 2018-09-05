@@ -13,10 +13,18 @@
 |:------|:-----|:-----|
 | id | int | null: false; unique: true; presence: true|
 |user_id | int | null: false |
-|img_video_url| string | null: false | 
 | body | string | |
 + add timestamps
 + index on user_id
+
+### post_imgs 
+| column name | datatype| description |
+|:------|:-----|:-----|
+| id | int | null: false; unique: true; presence: true|
+| post_id | int | null: false |
+| img_url | string | null: false |
++ add timestamps
+
 ### follows 
 | column name | datatype| description |
 |:------|:-----|:-----|
