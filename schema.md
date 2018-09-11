@@ -23,6 +23,7 @@
 | id | int | null: false; unique: true; presence: true| 
 |follower_id | int | null: false| 
 |followee_id | int | null: false |
+| noticed | boolean | |
 + index on [ follower_id, followee_id ]; unique: true
 + add timestamps
 ### likes 
@@ -31,6 +32,7 @@
 | id | int | null: false; uniq: true; presence: true| 
 | post_id | int | null: false |
 | liker_id | int | null: false |
+| noticed | boolean | |
 + add timestamps
 + index on [ post_id, liker_id ]; unique: true
 ### comments
@@ -41,4 +43,5 @@
 | post_id | int | null: false | |
 | author_id | int | null: false | |
 | parent_comment_id | int | |
+| noticed | boolean | |
 + add timestamps
