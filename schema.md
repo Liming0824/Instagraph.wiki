@@ -12,7 +12,7 @@
 |:------|:-----|:-----|
 | id | int | null: false; unique: true; presence: true|
 |user_id | int | null: false |
-| img_url | string | null: false |
+| image_url | string | null: false |
 + add timestamps
 + index on user_id
 
