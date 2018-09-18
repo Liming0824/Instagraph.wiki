@@ -41,6 +41,5 @@
 | body | text/string | null: false |
 | post_id | int | null: false | |
 | author_id | int | null: false | |
-| parent_comment_id | int | |
 | noticed | boolean | |
 + add timestamps
